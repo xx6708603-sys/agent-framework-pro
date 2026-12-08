@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-framework-pro"
+version = "1.0.0"
+description = "Deterministic, zero-dependency multi-agent framework: DAG planning, sandboxed tools, three-tier memory, rule-based evaluation, trace replay and cost budgets."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "agent-framework-pro contributors" }]
+keywords = ["agents", "multi-agent", "dag", "orchestration", "deterministic", "evaluation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/example/agent-framework-pro"
+
+[tool.setuptools.packages.find]
+where = ["src"]
